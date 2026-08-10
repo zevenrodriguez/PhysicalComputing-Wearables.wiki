@@ -1,6 +1,7 @@
 # What is Physical Computing?
 
 Physical Computing means building interactive physical systems by the use of software and hardware that can sense and respond to the analog world.
+
 ![Interactive System](images/img-001)
 
 ## Core Project Types:
@@ -23,11 +24,17 @@ Alternative Controllers: Designing custom human-interface devices beyond the key
 
 **Informative:** Visualizing digital data through physical movement or light.
 
-**Drones & 3D Printers:** Complex motion control and automated fabrication.
+**Robots, Drones & 3D Printers:** Complex motion control and automated fabrication.
 
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/17486b20-243d-4516-a0a0-74d72f356c99" />
+[Domino Drone](https://www.youtube.com/watch?v=8HEfIJlcFbs)
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/8HEfIJlcFbs?si=_4mf90dOHcluThXn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+![Drone](https://live.staticflickr.com/5676/21276730630_6380db55a7_b.jpg)
 
+"[Comelicottero](https://www.flickr.com/photos/105858358@N06/21276730630)" by [wemake_cc](https://www.flickr.com/photos/105858358@N06) is licensed under [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/?ref=openverse).
+
+![Makerbot Cupcake](https://upload.wikimedia.org/wikipedia/commons/5/58/MakerBot_Spikey_Gear_and_Raft_in_MakerBot_Cupcake_CNC.jpg)
+"[MakerBot Spikey Gear and Raft in MakerBot Cupcake CNC](https://commons.wikimedia.org/w/index.php?curid=16661958)" by [Baminnick](https://commons.wikimedia.org/w/index.php?title=User:Baminnick&action=edit&redlink=1) is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/?ref=openverse).
 
 
 Fun!!!
