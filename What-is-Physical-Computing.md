@@ -8,7 +8,7 @@ Physical Computing means building interactive physical systems by the use of sof
 
 **Assistive Tech:** Engineering solutions for accessibility and disability support.
 
-<img width="424" height="725" alt="image" src="https://github.com/user-attachments/assets/fb908b3e-5fac-4362-8144-7ae33a290f1b" />
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/fb908b3e-5fac-4362-8144-7ae33a290f1b" />
 
 [How Does a blind person pour a cup of hot water](https://[packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957](https://packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957))
 
