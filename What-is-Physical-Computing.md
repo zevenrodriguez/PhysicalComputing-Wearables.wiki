@@ -2,7 +2,7 @@
 
 Physical Computing means building interactive physical systems by the use of software and hardware that can sense and respond to the analog world.
 
-![Interactive System](images/img-001)
+![Interactive System](images/img-001.png)
 
 ## Core Project Types:
 
@@ -15,12 +15,12 @@ Physical Computing means building interactive physical systems by the use of sof
 ![Auto Lacing Shoe](https://content.instructables.com/FBI/7C8G/GB3W26UF/FBI7C8GGB3W26UF.jpg?frame=true&width=1024&height=1024&fit=bounds)
 
 [Auto Lacing Shoe](https://www.instructables.com/Power-Laces-the-Auto-lacing-shoe/)
+
 Alternative Controllers: Designing custom human-interface devices beyond the keyboard.
 
 **Games & Music:** Creating immersive physical entertainment and electronic instruments.
 
 [New Interfaces for Musical Expression](https://www.nime.org/)
-
 
 **Informative:** Visualizing digital data through physical movement or light.
 
