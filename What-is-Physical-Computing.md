@@ -27,6 +27,7 @@ Alternative Controllers: Designing custom human-interface devices beyond the key
 **Robots, Drones & 3D Printers:** Complex motion control and automated fabrication.
 
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/17486b20-243d-4516-a0a0-74d72f356c99" />
+
 [Domino Drone](https://www.youtube.com/watch?v=8HEfIJlcFbs)
 
 ![Drone](https://live.staticflickr.com/5676/21276730630_6380db55a7_b.jpg)
