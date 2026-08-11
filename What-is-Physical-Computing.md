@@ -4,7 +4,7 @@ Physical Computing means building interactive physical systems by the use of sof
 
 ![Interactive System](images/img-001.png)
 
-## Core Project Types:
+## Project Types:
 
 **Assistive Tech:** Engineering solutions for accessibility and disability support.
 
@@ -46,4 +46,6 @@ Alternative Controllers: Designing custom human-interface devices beyond the key
 
 Fun!!!
 
-[Physical Computing Pinterest Board](https://www.pinterest.com/zevenrodriguez/physical-computing/)
+### More Links
+* [Physical Computing Pinterest Board](https://www.pinterest.com/zevenrodriguez/physical-computing/)
+* [Past Projects](https://docs.google.com/document/d/12L9lgeCu-p1V2WOnRq6v3iG1rKlnCve8DRfgF_nnfC8/edit?usp=sharing)
