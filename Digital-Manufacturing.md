@@ -28,19 +28,18 @@ A vinyl cutter is a machine that cuts flat materials.
 
 ### Blades and Tools
 
-| Tool | Use |
-| --- | --- |
-| Fine-Point Blade + Housing | Most light- to medium-weight materials, including cardstock, vinyl, iron-on, poster board, and more |
-| Deep-Point Blade + Housing | Magnet, chipboard, stamp material, thick cardstock, stiffened felt, foam sheets, cardboard |
-| Scoring Stylus | Scores fold lines for cards, envelopes, boxes, and other 3D projects |
-| Wavy Blade | Decorative wavy cut edges |
+| Tool | Use | Image |
+| --- | --- | --- |
+| Fine-Point Blade + Housing | Most light- to medium-weight materials, including cardstock, vinyl, iron-on, poster board, and more | aimge |
+| Deep-Point Blade + Housing | Magnet, chipboard, stamp material, thick cardstock, stiffened felt, foam sheets, cardboard |  |
+| Scoring Stylus | Scores fold lines for cards, envelopes, boxes, and other 3D projects |  |
+| Wavy Blade | Decorative wavy cut edges | |
 | Perforation Blade | Perforated tear lines |
 | Engraving Tip | Engraves rigid surfaces |
 | Debossing Tip | Debosses cardstock and other materials |
 | Knife Blade + Drive Housing | Balsa wood (up to 3/32"), basswood (up to 1/16"), tooling leather (up to 7oz), garment leather (up to 5oz), Cricut chipboard (2mm), matboard (2-ply or 4-ply), craft foam (up to 3mm) |
 | Scoring Wheel Tip + Drive Housing | Pro-level precision for every crease-and-fold project |
-| Rotary Blade + Drive Housing | Delicate papers and unbacked fabric, including lace, felt, quilt batting, silk, denim, crepe and tissue paper, mulberry, and more | 
-<img width="320" alt="rotary blade" src="https://github.com/user-attachments/assets/f313260a-eb1a-4002-85ec-831820d7f657" /> |
+| Rotary Blade + Drive Housing | Delicate papers and unbacked fabric, including lace, felt, quilt batting, silk, denim, crepe and tissue paper, mulberry, and more | <img width="320" alt="rotary blade" src="https://github.com/user-attachments/assets/f313260a-eb1a-4002-85ec-831820d7f657" /> |
 
 
 ### Other Resources
