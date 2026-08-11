@@ -2,6 +2,7 @@
 
 
 Quick Navigation
+
 [[Getting-Started]]: Preparing your board and environment.
 
 [[Hardware-Overview]]: Detailed specs of the Circuit Playground Express.
