@@ -36,11 +36,12 @@ Alternative Controllers: Designing custom human-interface devices beyond the key
 
 [Domino Drone](https://www.youtube.com/watch?v=8HEfIJlcFbs)
 
-![Drone](https://live.staticflickr.com/5676/21276730630_6380db55a7_b.jpg)
+<img width="320" alt="Drone" src="https://live.staticflickr.com/5676/21276730630_6380db55a7_b.jpg" />
 
 "[Comelicottero](https://www.flickr.com/photos/105858358@N06/21276730630)" by [wemake_cc](https://www.flickr.com/photos/105858358@N06) is licensed under [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/?ref=openverse).
 
-![Makerbot Cupcake](https://upload.wikimedia.org/wikipedia/commons/5/58/MakerBot_Spikey_Gear_and_Raft_in_MakerBot_Cupcake_CNC.jpg)
+<img width="320" alt="Makerbot Cupcake" src="https://upload.wikimedia.org/wikipedia/commons/5/58/MakerBot_Spikey_Gear_and_Raft_in_MakerBot_Cupcake_CNC.jpg" />
+
 "[MakerBot Spikey Gear and Raft in MakerBot Cupcake CNC](https://commons.wikimedia.org/w/index.php?curid=16661958)" by [Baminnick](https://commons.wikimedia.org/w/index.php?title=User:Baminnick&action=edit&redlink=1) is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/?ref=openverse).
 
 
