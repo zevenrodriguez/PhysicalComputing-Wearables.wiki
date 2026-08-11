@@ -12,7 +12,7 @@ Physical Computing means building interactive physical systems by the use of sof
 
 [How Does a blind person pour a cup of hot water](https://[packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957](https://packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957))
 
-![Auto Lacing Shoe](https://content.instructables.com/FBI/7C8G/GB3W26UF/FBI7C8GGB3W26UF.jpg?frame=true&width=1024&height=1024&fit=bounds)
+<img width="320" alt="Auto Lacing Shoe" src="https://content.instructables.com/FBI/7C8G/GB3W26UF/FBI7C8GGB3W26UF.jpg?frame=true&width=1024&height=1024&fit=bounds" />
 
 [Auto Lacing Shoe](https://www.instructables.com/Power-Laces-the-Auto-lacing-shoe/)
 
