@@ -18,7 +18,13 @@ Physical Computing means building interactive physical systems by the use of sof
 
 Alternative Controllers: Designing custom human-interface devices beyond the keyboard.
 
-**Games & Music:** Creating immersive physical entertainment and electronic instruments.
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/ad00c398-cb56-4edf-9706-d82f523fdf4a" />
+
+[Driving Game](https://www.pinterest.com/pin/722687071452726171/)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/d7cc3c02-ac46-4c2f-8750-4a8adc63f99c" />
+
+[Karaokebot](https://www.youtube.com/watch?v=IbHfiO7Sy8U)
 
 [New Interfaces for Musical Expression](https://www.nime.org/)
 
