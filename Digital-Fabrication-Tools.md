@@ -1,17 +1,8 @@
 Digital manufacturing is an integrated approach to manufacturing that is centered around a computer system: vinyl cutters, laser cutters, 3D printers, and CNC mills.
 
-| Vinyl Cutter| Laser Cutter | CNC Machine | 3D Printer
+| Vinyl Cutter| Laser Cutter | CNC Machine | 3D Printer |
 | --- | --- | --- | --- | 
-
-![Vinyl cutter](images/img-075.png) ![Vinyl cutter](images/img-076.jpg)
-
-![3D printer](images/img-077.png) ![3D printer](images/img-078.jpg)
-
-![Laser cutting](images/img-079.png) ![Laser cutting](images/img-080.jpg)
-
-![CNC milling](images/img-081.png) ![CNC milling](images/img-082.jpg)
-
-
+| <img alt="Vinyl cutter" src="images/img-075.png" width="320"> | <img alt="Laser cutter" src="images/img-079.png" width="320"> | <img alt="CNC Machine" src="images/img-081.png" width="320"> | <img alt="3D printer" src="images/img-077.png" width="320"> |
 
 ## Vinyl Cutter
 
