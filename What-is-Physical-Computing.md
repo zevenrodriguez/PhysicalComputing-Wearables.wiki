@@ -16,7 +16,7 @@ Physical Computing means building interactive physical systems by the use of sof
 
 [Auto Lacing Shoe](https://www.instructables.com/Power-Laces-the-Auto-lacing-shoe/)
 
-Alternative Controllers: Designing custom human-interface devices beyond the keyboard.
+**Alternative Controllers:** Designing custom human-interface devices beyond the keyboard.
 
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/79141105-0408-46cc-9131-d6b23ccc6994" />
 
@@ -33,6 +33,12 @@ Alternative Controllers: Designing custom human-interface devices beyond the key
 [New Interfaces for Musical Expression](https://www.nime.org/)
 
 **Informative:** Visualizing digital data through physical movement or light.
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/63bf6356-263c-4e75-8eb0-cd4dfc6dcc06" />
+
+[HKMA Information Centre](https://www.ovaldesign.com.hk/project/hkma-information-centre/)
+
+
 
 **Robots, Drones & 3D Printers:** Complex motion control and automated fabrication.
 
