@@ -39,6 +39,7 @@ Physical Computing means building interactive physical systems by the use of sof
 [HKMA Information Centre](https://www.ovaldesign.com.hk/project/hkma-information-centre/)
 
 <img width="320" alt="Spreng Exhibit Easels" src="https://github.com/user-attachments/assets/483ca9ee-d640-40b1-b507-763472edf706" />
+
 Spreng Exhibit Easels
 
 **Robots, Drones & 3D Printers:** Complex motion control and automated fabrication.
