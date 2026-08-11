@@ -39,7 +39,9 @@ A vinyl cutter is a machine that cuts flat materials.
 | Debossing Tip | Debosses cardstock and other materials |
 | Knife Blade + Drive Housing | Balsa wood (up to 3/32"), basswood (up to 1/16"), tooling leather (up to 7oz), garment leather (up to 5oz), Cricut chipboard (2mm), matboard (2-ply or 4-ply), craft foam (up to 3mm) |
 | Scoring Wheel Tip + Drive Housing | Pro-level precision for every crease-and-fold project |
-| Rotary Blade + Drive Housing | Delicate papers and unbacked fabric, including lace, felt, quilt batting, silk, denim, crepe and tissue paper, mulberry, and more |
+| Rotary Blade + Drive Housing | Delicate papers and unbacked fabric, including lace, felt, quilt batting, silk, denim, crepe and tissue paper, mulberry, and more | 
+<img width="320" alt="rotary blade" src="https://github.com/user-attachments/assets/f313260a-eb1a-4002-85ec-831820d7f657" /> |
+
 
 ### Other Resources
 
