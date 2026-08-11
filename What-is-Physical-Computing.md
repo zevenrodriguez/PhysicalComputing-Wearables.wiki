@@ -18,6 +18,10 @@ Physical Computing means building interactive physical systems by the use of sof
 
 Alternative Controllers: Designing custom human-interface devices beyond the keyboard.
 
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/79141105-0408-46cc-9131-d6b23ccc6994" />
+
+[Dino Game](https://x.com/fastworkers6/status/1570198046327046144?t=UiLVz-7baoetalVhFEUnCg&s=09&utm_source=Pinterest&utm_medium=organic)
+
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/ad00c398-cb56-4edf-9706-d82f523fdf4a" />
 
 [Driving Game](https://www.pinterest.com/pin/722687071452726171/)
