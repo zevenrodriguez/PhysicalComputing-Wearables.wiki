@@ -104,7 +104,7 @@ Lexan, PVC, Styrene, Polyesters, PET films, Polypropylene, Vinyl, Glass, Metal, 
 
 ### Laser Cutting Examples
 
-![Laser cut example](images/img-100.png)
+![Laser cut example](images/img-100.png){width:320px}
 
 *["laser cut letter in progress"](https://www.flickr.com/photos/49689051@N00/5093349577) by [pdinnen](https://www.flickr.com/photos/49689051@N00) is licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/?ref=ccsearch&atype=rich)*
 
