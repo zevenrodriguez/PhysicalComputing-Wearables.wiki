@@ -9,7 +9,7 @@ An overview of common materials used for physical computing enclosures, wearable
   - Tracing or Vellum - translucent/transparent
   - Chipboard - sturdy, heavyweight, neutral-colored paperboard
 
-<img width="320" alt="paper weights" src="images/paperweightguide.png" />
+<img width="100%" alt="paper weights" src="images/paperweightguide.png" />
 
 ## Wood Types
 
@@ -84,11 +84,48 @@ An overview of common materials used for physical computing enclosures, wearable
 
 ## Glue
 
+<img alt="glue types" src="images/glues.png" width="400px">
+
+🟡 1. Wood Glue
+
+Wood glue (e.g., Titebond, Elmer's Wood Glue) is a PVA-based adhesive specifically formulated for bonding wood and porous materials. It creates a strong, durable bond that is often stronger than the wood itself. It dries clear, can be sanded and painted over, and cleans up with water when wet. Requires clamping while drying (typically 30–60 minutes). Best for: woodworking, carpentry, furniture assembly.
+
+🔵 2. Super Glue
+
+Super glue (cyanoacrylate) is a fast-bonding, high-strength adhesive that bonds in seconds. It works best on tight-fitting, non-porous surfaces such as metal, ceramics, glass, and some plastics. It is not ideal for flexible materials or large gap-filling. Brittle when dry and can be weakened by moisture over time. Best for: small repairs, tight joints, quick fixes.
+
+🟣 3. Epoxy
+
+Epoxy is a two-part adhesive (resin + hardener) that must be mixed before use. Once cured, it creates an extremely strong, rigid, waterproof bond that resists heat and chemicals. It can bond almost any material including metal, wood, glass, and ceramics, and can fill gaps. Cure time ranges from 5 minutes to 24 hours depending on the formula. Best for: heavy-duty repairs, multi-material bonding, structural applications.
+
+🟠 4. Elmer's Glue
+
+Elmer's School Glue is a water-based PVA glue that is non-toxic, washable, and safe for all ages. It dries clear and flexible, making it great for lightweight materials. It is not waterproof and has a weaker bond than wood glue. Easy to clean up with water. Best for: paper, cardboard, fabric, light crafts, school projects.
+
+🔴 5. Contact Cement
+
+Contact cement (e.g., DAP Weldwood) is a solvent-based adhesive applied to both surfaces, allowed to dry, then pressed together for an instant, permanent bond. It is extremely strong and flexible, resistant to heat and water. Requires good ventilation due to fumes. Once bonded, repositioning is not possible. Best for: laminates, veneers, leather, rubber, large surface bonding.
+
+
 Coming soon!
 
 # Tools
 
 ## Hammers
+
+<img alt="hammers" src="images/hammers.png" width="100%">
+
+Claw Hammer
+
+The claw hammer is the most common household and carpentry hammer. It features a flat striking face on one end of the steel head for driving nails, and a forked, curved claw on the opposite end for pulling nails out of wood. The handle is typically made of wood, fiberglass, or steel. It is a general-purpose tool used in woodworking, framing, and everyday construction tasks.
+
+Ball Peen Hammer
+
+The ball peen hammer (also spelled "ball-pein") is a metalworking tool. It has a flat face on one end for striking, and a rounded, dome-shaped ball on the opposite end. The ball end is used for shaping and peening metal, rounding off edges of fasteners, and striking punches and chisels. It is a staple tool in machining, blacksmithing, and metal fabrication.
+
+Mallet
+
+The mallet is a hammer with a large, cylindrical head typically made of rubber, wood, or plastic. Unlike metal hammers, the soft head allows it to strike surfaces without leaving marks or causing damage. It is commonly used in woodworking to drive chisels, assembling furniture joints, and in leatherworking or crafting. The rubber mallet is also useful for fitting parts together that could be damaged by a metal hammer.
 
 
 ## Pliers and Wire Cutters
