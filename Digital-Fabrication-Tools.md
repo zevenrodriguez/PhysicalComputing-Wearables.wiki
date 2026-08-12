@@ -78,21 +78,21 @@ To purchase materials, visit the [B.E. W.R. Miller Fabrication Lab](https://www.
 
 #### Current Price List
 
-| Material | Thickness | Price |
-| --- | --- | --- |
-| Acrylic - 24"x36" | 1/4" | $51 |
-| Acrylic - 24"x36" | 1/8" | $27 |
-| Acrylic - 24"x36" | 1/16" | $21 |
-| Acrylic - 18"x32" | 1/4" | $40 |
-| Acrylic - 18"x32" | 1/8" | $21 |
-| Acrylic - 18"x32" | 1/16" | $15 |
-| Plywood - 24"x36" | 1/4" | $28 |
-| Plywood - 24"x36" | 1/8" | $20 |
-| Plywood - 18"x32" | 1/4" | $18 |
-| Plywood - 18"x32" | 1/8" | $14 |
-| Chipboard - 36"x30 | 2 ply | $3 |
-| Bristol paper - 22"x28" | - | $3 |
-| Black Museum Board - 28"x22" | - | $9 |
+| Material | Thickness | 
+| --- | --- | 
+| Acrylic - 24"x36" | 1/4" |
+| Acrylic - 24"x36" | 1/8" | 
+| Acrylic - 24"x36" | 1/16" | 
+| Acrylic - 18"x32" | 1/4" |
+| Acrylic - 18"x32" | 1/8" | 
+| Acrylic - 18"x32" | 1/16" | 
+| Plywood - 24"x36" | 1/4" | 
+| Plywood - 24"x36" | 1/8" | 
+| Plywood - 18"x32" | 1/4" | 
+| Plywood - 18"x32" | 1/8" | 
+| Chipboard - 36"x30 | 2 ply | 
+| Bristol paper - 22"x28" | - | 
+| Black Museum Board - 28"x22" | - | 
 
 #### Approved Materials
 
