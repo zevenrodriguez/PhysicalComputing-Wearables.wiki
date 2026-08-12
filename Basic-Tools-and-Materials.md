@@ -9,7 +9,7 @@ An overview of common materials used for physical computing enclosures, wearable
   - Tracing or Vellum - translucent/transparent
   - Chipboard - sturdy, heavyweight, neutral-colored paperboard
 
-<img width="320" alt="paper weights" src="images/paperweightguide.png" />
+<img width="100%" alt="paper weights" src="images/paperweightguide.png" />
 
 ## Wood Types
 
