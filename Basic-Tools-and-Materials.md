@@ -84,6 +84,29 @@ An overview of common materials used for physical computing enclosures, wearable
 
 ## Glue
 
+<img alt="glue types" src="images/glues.png" width="400px">
+
+🟡 1. Wood Glue
+
+Wood glue (e.g., Titebond, Elmer's Wood Glue) is a PVA-based adhesive specifically formulated for bonding wood and porous materials. It creates a strong, durable bond that is often stronger than the wood itself. It dries clear, can be sanded and painted over, and cleans up with water when wet. Requires clamping while drying (typically 30–60 minutes). Best for: woodworking, carpentry, furniture assembly.
+
+🔵 2. Super Glue
+
+Super glue (cyanoacrylate) is a fast-bonding, high-strength adhesive that bonds in seconds. It works best on tight-fitting, non-porous surfaces such as metal, ceramics, glass, and some plastics. It is not ideal for flexible materials or large gap-filling. Brittle when dry and can be weakened by moisture over time. Best for: small repairs, tight joints, quick fixes.
+
+🟣 3. Epoxy
+
+Epoxy is a two-part adhesive (resin + hardener) that must be mixed before use. Once cured, it creates an extremely strong, rigid, waterproof bond that resists heat and chemicals. It can bond almost any material including metal, wood, glass, and ceramics, and can fill gaps. Cure time ranges from 5 minutes to 24 hours depending on the formula. Best for: heavy-duty repairs, multi-material bonding, structural applications.
+
+🟠 4. Elmer's Glue
+
+Elmer's School Glue is a water-based PVA glue that is non-toxic, washable, and safe for all ages. It dries clear and flexible, making it great for lightweight materials. It is not waterproof and has a weaker bond than wood glue. Easy to clean up with water. Best for: paper, cardboard, fabric, light crafts, school projects.
+
+🔴 5. Contact Cement
+
+Contact cement (e.g., DAP Weldwood) is a solvent-based adhesive applied to both surfaces, allowed to dry, then pressed together for an instant, permanent bond. It is extremely strong and flexible, resistant to heat and water. Requires good ventilation due to fumes. Once bonded, repositioning is not possible. Best for: laminates, veneers, leather, rubber, large surface bonding.
+
+
 Coming soon!
 
 # Tools
