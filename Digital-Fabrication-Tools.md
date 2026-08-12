@@ -26,15 +26,15 @@ A vinyl cutter is a machine that cuts flat materials.
 
 | Tool | Use | Image |
 | --- | --- | --- |
-| Fine-Point Blade + Housing | Most light- to medium-weight materials, including cardstock, vinyl, iron-on, poster board, and more | images\img-083.png |
-| Deep-Point Blade + Housing | Magnet, chipboard, stamp material, thick cardstock, stiffened felt, foam sheets, cardboard | <img alt="3D printer" src="images/img-084.png" width="320"> |
-| Scoring Stylus | Scores fold lines for cards, envelopes, boxes, and other 3D projects | <img alt="3D printer" src="images/img-085.png" width="320"> |
-| Wavy Blade | Decorative wavy cut edges | <img alt="3D printer" src="images/img-086.png" width="320"> |
-| Perforation Blade | Perforated tear lines |<img alt="3D printer" src="images/img-077.png" width="320"> |
-| Engraving Tip | Engraves rigid surfaces | <img alt="3D printer" src="images/img-088.png" width="320"> |
-| Debossing Tip | Debosses cardstock and other materials |<img alt="3D printer" src="images/img-089.png" width="320"> |
-| Knife Blade + Drive Housing | Balsa wood (up to 3/32"), basswood (up to 1/16"), tooling leather (up to 7oz), garment leather (up to 5oz), Cricut chipboard (2mm), matboard (2-ply or 4-ply), craft foam (up to 3mm) | <img alt="3D printer" src="images/img-090.png" width="320">|
-| Scoring Wheel Tip + Drive Housing | Pro-level precision for every crease-and-fold project | <img alt="3D printer" src="images/img-091.png" width="320"> |
+| Fine-Point Blade + Housing | Most light- to medium-weight materials, including cardstock, vinyl, iron-on, poster board, and more | <img alt="Fine-Point Blade + Housing " src="images/img-083.png" width="320"> |
+| Deep-Point Blade + Housing | Magnet, chipboard, stamp material, thick cardstock, stiffened felt, foam sheets, cardboard | <img alt="Deep-Point Blade" src="images/img-084.png" width="320"> |
+| Scoring Stylus | Scores fold lines for cards, envelopes, boxes, and other 3D projects | <img alt="Scoring Stylus" src="images/img-085.png" width="320"> |
+| Wavy Blade | Decorative wavy cut edges | <img alt="Wavy Blade" src="images/img-086.png" width="320"> |
+| Perforation Blade | Perforated tear lines |<img alt="Perforation Blade" src="images/img-077.png" width="320"> |
+| Engraving Tip | Engraves rigid surfaces | <img alt="Engraving Tip" src="images/img-088.png" width="320"> |
+| Debossing Tip | Debosses cardstock and other materials |<img alt="Debossing Tip" src="images/img-089.png" width="320"> |
+| Knife Blade + Drive Housing | Balsa wood (up to 3/32"), basswood (up to 1/16"), tooling leather (up to 7oz), garment leather (up to 5oz), Cricut chipboard (2mm), matboard (2-ply or 4-ply), craft foam (up to 3mm) | <img alt="Knife Blade" src="images/img-090.png" width="320">|
+| Scoring Wheel Tip + Drive Housing | Pro-level precision for every crease-and-fold project | <img alt="Scoring Wheel Tip" src="images/img-091.png" width="320"> |
 | Rotary Blade + Drive Housing | Delicate papers and unbacked fabric, including lace, felt, quilt batting, silk, denim, crepe and tissue paper, mulberry, and more | <img width="320" alt="rotary blade" src="https://github.com/user-attachments/assets/f313260a-eb1a-4002-85ec-831820d7f657" /> |
 
 
