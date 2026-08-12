@@ -30,7 +30,7 @@ A vinyl cutter is a machine that cuts flat materials.
 | Deep-Point Blade + Housing | Magnet, chipboard, stamp material, thick cardstock, stiffened felt, foam sheets, cardboard | <img alt="Deep-Point Blade" src="images/img-084.png" width="320"> |
 | Scoring Stylus | Scores fold lines for cards, envelopes, boxes, and other 3D projects | <img alt="Scoring Stylus" src="images/img-085.png" width="320"> |
 | Wavy Blade | Decorative wavy cut edges | <img alt="Wavy Blade" src="images/img-086.png" width="320"> |
-| Perforation Blade | Perforated tear lines |<img alt="Perforation Blade" src="images/img-077.png" width="320"> |
+| Perforation Blade | Perforated tear lines |<img alt="Perforation Blade" src="images/img-087.png" width="320"> |
 | Engraving Tip | Engraves rigid surfaces | <img alt="Engraving Tip" src="images/img-088.png" width="320"> |
 | Debossing Tip | Debosses cardstock and other materials |<img alt="Debossing Tip" src="images/img-089.png" width="320"> |
 | Knife Blade + Drive Housing | Balsa wood (up to 3/32"), basswood (up to 1/16"), tooling leather (up to 7oz), garment leather (up to 5oz), Cricut chipboard (2mm), matboard (2-ply or 4-ply), craft foam (up to 3mm) | <img alt="Knife Blade" src="images/img-090.png" width="320">|
