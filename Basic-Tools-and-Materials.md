@@ -90,6 +90,20 @@ Coming soon!
 
 ## Hammers
 
+<img alt="hammers" src="images/hammers.png" width="100%">
+
+Claw Hammer
+
+The claw hammer is the most common household and carpentry hammer. It features a flat striking face on one end of the steel head for driving nails, and a forked, curved claw on the opposite end for pulling nails out of wood. The handle is typically made of wood, fiberglass, or steel. It is a general-purpose tool used in woodworking, framing, and everyday construction tasks.
+
+Ball Peen Hammer
+
+The ball peen hammer (also spelled "ball-pein") is a metalworking tool. It has a flat face on one end for striking, and a rounded, dome-shaped ball on the opposite end. The ball end is used for shaping and peening metal, rounding off edges of fasteners, and striking punches and chisels. It is a staple tool in machining, blacksmithing, and metal fabrication.
+
+Mallet
+
+The mallet is a hammer with a large, cylindrical head typically made of rubber, wood, or plastic. Unlike metal hammers, the soft head allows it to strike surfaces without leaving marks or causing damage. It is commonly used in woodworking to drive chisels, assembling furniture joints, and in leatherworking or crafting. The rubber mallet is also useful for fitting parts together that could be damaged by a metal hammer.
+
 
 ## Pliers and Wire Cutters
 
