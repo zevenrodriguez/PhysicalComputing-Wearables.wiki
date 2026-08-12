@@ -130,12 +130,24 @@ The mallet is a hammer with a large, cylindrical head typically made of rubber, 
 
 ## Pliers and Wire Cutters
 
+<img alt="hammers" src="images/wirecutters.png" width="100%">
 
+🟢 1. Wire Strippers
 
+Wire strippers are a specialized hand tool designed to remove the plastic insulation from electrical wires without cutting or damaging the metal conductor underneath. They feature multiple sized notches along the jaws, each corresponding to a specific wire gauge (AWG), allowing clean, precise stripping. Many models also include a built-in wire cutter for trimming wire to length. Essential for any electronics, physical computing, or wiring project. Best for: preparing wires for soldering, terminals, or connectors.
+
+🔵 2. Needle Nose Pliers
+
+Needle nose pliers (also called long-nose pliers) have long, tapered, pointed jaws that allow access into tight or confined spaces where regular pliers cannot reach. The jaws are typically serrated for a strong grip on small components, wires, and fasteners. They are ideal for bending, shaping, twisting, and holding small parts. A staple tool in electronics, jewelry making, and general repair work. Best for: gripping small components, bending wire leads, working in tight spaces.
+
+🔴 3. Wire Snips / Flush Cutters
+
+Wire snips (also called flush cutters or diagonal cutters) are precision cutting tools designed to cleanly cut wire, zip ties, and component leads. The flat cutting face on flush cutters leaves a nearly flat, flush cut with minimal protrusion — critical when trimming leads on a circuit board. Most models are spring-loaded to reduce hand fatigue during repetitive use. Best for: trimming component leads after soldering, cutting wire to length, electronics assembly and circuit board work.
 
 ## Measuring Tools
 
 ### Calipers
 
+- [Using Calipers](https://littlemachineshop.com/images/gallery/Instructions/UsingCalipers.pdf)
 
 ### Measuring Tape
