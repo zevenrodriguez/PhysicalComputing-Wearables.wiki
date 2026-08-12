@@ -42,7 +42,7 @@ A vinyl cutter is a machine that cuts flat materials.
 
 - [https://www.templatemaker.nl/en](https://www.templatemaker.nl/en/)
 - [https://openclipart.org/](https://openclipart.org/)
-- Microsoft Copilot
+- AI Generated
 
 ### Vinyl Cutter Examples
 
