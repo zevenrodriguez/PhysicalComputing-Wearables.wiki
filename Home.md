@@ -4,8 +4,6 @@ Physical Computing means building interactive physical systems by the use of sof
 
 ![Interactive System](images/img-001.png)
 
-> For a curated collection of visual examples and project ideas, visit our [Physical Computing Pinterest Board](https://www.pinterest.com/zevenrodriguez/physical-computing/).
-
 ---
 
 ## 📚 Quick Navigation
@@ -33,29 +31,163 @@ Physical Computing means building interactive physical systems by the use of sof
 
 Physical Computing means building interactive physical systems by the use of software and hardware that can sense and respond to the analog world.
 
-### Project Types
+## Project Types:
 
 **Assistive Tech:** Engineering solutions for accessibility and disability support.
-- [How Does a Blind Person Pour a Cup of Hot Water](https://packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4)
-- [Auto Lacing Shoe](https://www.instructables.com/Power-Laces-the-Auto-lacing-shoe/)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/fb908b3e-5fac-4362-8144-7ae33a290f1b" />
+
+[How Does a blind person pour a cup of hot water](https://[packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957](https://packaged-media.redd.it/v9h777wpzlc61/pb/m2-res_720p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1786399200&s=2198a6d99c2ba3935d14de48d387aaeb1171b957))
+
+<img width="320" alt="Auto Lacing Shoe" src="https://content.instructables.com/FBI/7C8G/GB3W26UF/FBI7C8GGB3W26UF.jpg?frame=true&width=1024&height=1024&fit=bounds" />
+
+[Auto Lacing Shoe](https://www.instructables.com/Power-Laces-the-Auto-lacing-shoe/)
 
 **Alternative Controllers:** Designing custom human-interface devices beyond the keyboard.
-- [Dino Game Controller](https://x.com/fastworkers6/status/1570198046327046144)
-- [Driving Game Controller](https://www.pinterest.com/pin/722687071452726171/)
-- [Karaokebot](https://www.youtube.com/watch?v=IbHfiO7Sy8U)
-- [New Interfaces for Musical Expression](https://www.nime.org/)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/79141105-0408-46cc-9131-d6b23ccc6994" />
+
+[Dino Game](https://x.com/fastworkers6/status/1570198046327046144?t=UiLVz-7baoetalVhFEUnCg&s=09&utm_source=Pinterest&utm_medium=organic)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/ad00c398-cb56-4edf-9706-d82f523fdf4a" />
+
+[Driving Game](https://www.pinterest.com/pin/722687071452726171/)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/d7cc3c02-ac46-4c2f-8750-4a8adc63f99c" />
+
+[Karaokebot](https://www.youtube.com/watch?v=IbHfiO7Sy8U)
+
+[New Interfaces for Musical Expression](https://www.nime.org/)
 
 **Informative:** Visualizing digital data through physical movement or light.
-- [HKMA Information Centre](https://www.ovaldesign.com.hk/project/hkma-information-centre/)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/63bf6356-263c-4e75-8eb0-cd4dfc6dcc06" />
+
+[HKMA Information Centre](https://www.ovaldesign.com.hk/project/hkma-information-centre/)
+
+<img width="320" alt="Spreng Exhibit Easels" src="https://github.com/user-attachments/assets/483ca9ee-d640-40b1-b507-763472edf706" />
+
+Spreng Exhibit Easels
 
 **Robots, Drones & 3D Printers:** Complex motion control and automated fabrication.
-- [Domino Drone](https://www.youtube.com/watch?v=8HEfIJlcFbs)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/17486b20-243d-4516-a0a0-74d72f356c99" />
+
+[Domino Drone](https://www.youtube.com/watch?v=8HEfIJlcFbs)
+
+<img width="320" alt="Drone" src="https://live.staticflickr.com/5676/21276730630_6380db55a7_b.jpg" />
+
+"[Comelicottero](https://www.flickr.com/photos/105858358@N06/21276730630)" by [wemake_cc](https://www.flickr.com/photos/105858358@N06) is licensed under [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/?ref=openverse).
+
+<img width="320" alt="Makerbot Cupcake" src="https://upload.wikimedia.org/wikipedia/commons/5/58/MakerBot_Spikey_Gear_and_Raft_in_MakerBot_Cupcake_CNC.jpg" />
+
+"[MakerBot Spikey Gear and Raft in MakerBot Cupcake CNC](https://commons.wikimedia.org/w/index.php?curid=16661958)" by [Baminnick](https://commons.wikimedia.org/w/index.php?title=User:Baminnick&action=edit&redlink=1) is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/?ref=openverse).
+
+
+Fun!!!
+
 
 ### More Links
 - [Physical Computing Pinterest Board](https://www.pinterest.com/zevenrodriguez/physical-computing/)
 - [Past Projects](https://docs.google.com/document/d/12L9lgeCu-p1V2WOnRq6v3iG1rKlnCve8DRfgF_nnfC8/edit?usp=sharing)
+- [Photo Gallery](https://photos.app.goo.gl/7QG41ZaNGuzxdu6cA)
 
 ---
+
+## 🖥️ Hardware Overview
+
+This section covers what a microcontroller is, the different development boards you'll encounter, and the detailed specs of the **Adafruit Circuit Playground Express**.
+
+### What is a Microcontroller?
+- A small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals.
+- Used in automatically controlled products: automobile engine control systems, implantable medical devices, remote controls, appliances, power tools, and more.
+
+![Small microcontroller board example](images/img-002.png)
+
+### Microcontroller vs Development Boards
+
+![Microcontroller vs Development Board](images/microcontrollervsdevboard.png)
+
+Microcontroller
+
+A microcontroller is a single integrated circuit (IC chip) that contains everything a small computer needs — a processor core, memory, and programmable I/O — all on one tiny chip.
+
+Self-contained chip — no extra board needed
+Requires external components (voltage regulators, USB interfaces, crystals) to function in a circuit
+Soldered directly onto a custom PCB (printed circuit board)
+Extremely compact and low cost (often less than $1–$5)
+Used in final products — appliances, cars, medical devices, toys
+Requires advanced knowledge to work with directly
+
+💡 Example: ATmega328P (the chip inside an Arduino), ATSAMD21 (the chip inside the Circuit Playground Express)
+
+Development Board
+
+A development board is a ready-to-use circuit board built around a microcontroller that exposes its pins and adds supporting components so you can prototype quickly without advanced electronics knowledge.
+
+Built around a microcontroller — the chip is already soldered on
+Exposes pins via headers or pads for easy wiring
+Includes built-in USB, power regulation, status LEDs, and reset buttons
+Often includes onboard sensors and components (buttons, NeoPixels, microphone, etc.)
+Beginner friendly — plug in via USB and start coding immediately
+Easy to reprogram as many times as needed
+
+💡 Examples: Adafruit Circuit Playground Express, Arduino Uno, Raspberry Pi, Adafruit Feather
+
+Quick Comparison
+
+Would you like this added to the Hardware Overview section of your Home.md?
+
+Provide your feedback on BizChat
+You said:
+can i have it in text version
+Copilot said:
+🖥️ Microcontroller vs Development Board
+Microcontroller
+
+A microcontroller is a single integrated circuit (IC chip) that contains everything a small computer needs — a processor core, memory, and programmable I/O — all on one tiny chip.
+
+Single integrated circuit
+Contains processor, memory, and I/O peripherals
+Requires external components to function (voltage regulators, USB interfaces, crystals)
+Soldered directly onto a custom PCB
+Extremely compact and low cost (often less than $1–$5)
+Used in final products — appliances, cars, medical devices, toys
+Requires advanced electronics knowledge to work with directly
+
+💡 Example: ATmega328P (the chip inside an Arduino), ATSAMD21 (the chip inside the Circuit Playground Express)
+
+Development Board
+
+A development board is a ready-to-use circuit board built around a microcontroller that exposes its pins and adds supporting components so you can prototype quickly.
+
+Built around a microcontroller — the chip is already soldered on
+Exposes pins via headers or pads for easy wiring
+Includes built-in USB, power regulation, status LEDs, and reset buttons
+Often includes onboard sensors and components (buttons, NeoPixels, microphone, etc.)
+Beginner friendly — plug in via USB and start coding immediately
+Easy to reprogram as many times as needed
+
+💡 Examples: Adafruit Circuit Playground Express, Arduino Uno, Raspberry Pi, Adafruit Feather
+
+Common Types of Microcontrollers and Development Boards:
+
+| Pic | AVR | ARM | RISC |
+
+| Board | Processor |
+|---|---|
+| Microchip PIC | PIC |
+| Propeller Parallax | Propeller |
+| Arduino | ATMEL |
+| Beaglebone | ARM |
+| Raspberry Pi | ARM |
+| Adafruit Feather | ATSAMD21 ARM Cortex M0 |
+
+### Licensing
+
+**Open Source Software:** Software that can be freely used, changed, and shared by anyone under licenses that comply with the Open Source Definition.
+
+**Open Source Hardware:** The CERN-OHL is to hardware what the GPL is to software — anyone should be able to see, study, modify, and share the design documentation.
 
 ## 🚀 Getting Started
 
@@ -98,33 +230,7 @@ Current Adafruit libraries can be downloaded here: [https://circuitpython.org/li
 
 ---
 
-## 🖥️ Hardware Overview
 
-This section covers what a microcontroller is, the different development boards you'll encounter, and the detailed specs of the **Adafruit Circuit Playground Express**.
-
-### What is a Microcontroller?
-- A small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals.
-- Used in automatically controlled products: automobile engine control systems, implantable medical devices, remote controls, appliances, power tools, and more.
-
-![Small microcontroller board example](images/img-002.png)
-
-### Development Boards
-A development board is a printed circuit board built around a microcontroller that exposes its pins for prototyping. Common families include:
-
-| Board | Processor |
-|---|---|
-| Microchip PIC | PIC |
-| Propeller Parallax | Propeller |
-| Arduino | ATMEL |
-| Beaglebone | ARM |
-| Raspberry Pi | ARM |
-| Adafruit Feather | ATSAMD21 ARM Cortex M0 |
-
-### Licensing
-
-**Open Source Software:** Software that can be freely used, changed, and shared by anyone under licenses that comply with the Open Source Definition.
-
-**Open Source Hardware:** The CERN-OHL is to hardware what the GPL is to software — anyone should be able to see, study, modify, and share the design documentation.
 
 ### About the [Adafruit Circuit Playground Express](https://www.adafruit.com/product/3333)
 
