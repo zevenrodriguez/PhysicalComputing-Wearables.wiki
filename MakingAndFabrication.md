@@ -24,42 +24,168 @@ Paper comes in different weights and thicknesses.
 
 ![Paper types](images/paperweightguide.png)
 
-### Wood Types
+### 🪵 Wood Types
 
 | Category | Examples |
 |---|---|
-| Solid | Oak, Cherry, Mahogany, Cedar, Pine |
-| Plywood | Multiple thin layers glued together; may have a finishing layer |
-| Softwoods | Balsa |
-| Composites | MDF (Medium Density Fibreboard), Hardboard |
-| Veneer | Thin sheet of wood |
+| **Solid Wood** | Oak, Cherry, Mahogany, Cedar, Pine |
+| **Plywood** | Multiple thin layers glued together; may have a finishing layer |
+| **Softwoods** | Balsa |
+| **Composites** | MDF (Medium Density Fibreboard), Hardboard |
+| **Veneer** | Thin sheet of wood |
 
-![Wood types](images/img-065.jpg)
+![Wood types](images/woodtypes.png)
+
+### Solid Wood
+Natural wood cut directly from a tree. Each species has unique grain patterns, color, and hardness.
+- **Oak** — Strong, durable, prominent grain; used in furniture and flooring
+- **Cherry** — Smooth fine grain, reddish-brown tone; used in cabinetry and instruments
+- **Mahogany** — Rich reddish-brown, easy to work with; used in furniture and boats
+- **Cedar** — Lightweight, aromatic, rot-resistant; used in outdoor projects and storage
+- **Pine** — Pale yellow, soft and easy to cut; common in construction and beginner woodworking
+
+### Plywood
+Multiple thin layers (plies) of wood veneer glued together with alternating grain directions for added strength and stability. May have a finishing layer on the surface for a clean appearance. Available in 1/8", 1/4", and 1/2" thicknesses. Common in laser cutting and fabrication.
+
+### Softwoods
+Softwoods come from coniferous (cone-bearing) trees and are generally lighter and easier to cut than hardwoods.
+- **Balsa** — Extremely lightweight and easy to cut; ideal for model making, prototyping, and RC aircraft
+
+### Composites
+Engineered wood products made by binding wood fibers, particles, or strands together with adhesives.
+- **MDF (Medium Density Fibreboard)** — Smooth, uniform surface with no grain; ideal for painting and laser cutting; heavy and not moisture resistant
+- **Hardboard** — Dense, smooth, thin panel made from compressed wood fibers; used for backing panels and templates
+
+### Veneer
+An extremely thin slice of real wood (typically 0.6mm–6mm thick) applied over a core material. Used to give the appearance of solid wood at a lower cost. Flexible enough to wrap around curved surfaces.
 
 ### Metal Types
-- Aluminum
-- Steel
-- Stainless Steel
-- Copper
 
-[Metal Facts](http://www.myinterestingfacts.com/metal-facts/)
+| Metal | Key Properties | Common Uses |
+|---|---|---|
+| **Aluminum** | Lightweight, corrosion resistant, conductive | Enclosures, frames, aircraft, electronics |
+| **Steel** | Strong, durable, magnetic, affordable | Construction, tools, machinery |
+| **Stainless Steel** | Corrosion resistant, hygienic, strong | Medical tools, kitchen equipment, fasteners |
+| **Copper** | Excellent conductor, antimicrobial, malleable | Wiring, electronics, plumbing, PCBs |
 
-### Plastic Types
+![Wood types](images/metaltypes.png)
 
-[Eleven Most Important Plastics](https://www.creativemechanisms.com/blog/eleven-most-important-plastics)
+### Aluminum
+A lightweight, silvery-white metal that is one of the most widely used metals in the world.
+- **Lightweight** — about one-third the weight of steel
+- **Corrosion resistant** — naturally forms a protective oxide layer
+- **Easy to machine and cut** — great for CNC milling and laser cutting
+- **Conducts electricity and heat** well
+- **Recyclable** — 100% recyclable without loss of quality
+
+> 💡 *Found in: aircraft, electronics enclosures, bicycle frames, heat sinks, cans*
+
+### Steel
+An alloy of iron and carbon, steel is one of the most common and affordable structural metals.
+- **Strong and durable** — high tensile strength
+- **Magnetic** — can be attracted to magnets (unlike stainless steel)
+- **Affordable and widely available**
+- Can rust when exposed to moisture without protective coating
+- Available in many forms: sheet, rod, tube, angle iron
+
+> 💡 *Found in: construction, automotive frames, tools, machinery, bridges*
+
+### Stainless Steel
+An alloy of steel with at least 10.5% chromium, which gives it its corrosion-resistant properties.
+- **Corrosion and rust resistant** — does not oxidize easily
+- **Hygienic and easy to clean** — non-porous surface
+- **Strong** — maintains structural integrity under stress
+- **Non-magnetic** in most grades (304, 316)
+- More expensive than regular steel
+
+> 💡 *Found in: medical instruments, kitchen appliances, food processing equipment, fasteners, jewelry*
+
+### Copper
+A reddish-brown metal known for being one of the best electrical and thermal conductors.
+- **Excellent electrical conductor** — second only to silver
+- **Antimicrobial** — naturally kills bacteria and viruses on contact
+- **Malleable and ductile** — easy to bend and shape without breaking
+- **Corrosion resistant** — develops a green patina (verdigris) over time
+- Heavier and more expensive than aluminum
+
+> 💡 *Found in: electrical wiring, PCB traces, plumbing pipes, heat exchangers, conductive thread in wearables*
+
+## Plastic Types
 
 | Plastic | Notes |
 |---|---|
-| Acrylic | Rigid, transparent sheets — common in laser cutting |
-| Plexi-Glass | Shatter-resistant alternative to glass |
-| Nylon | Flexible, strong, used in 3D printing |
-| ABS | Durable thermoplastic (LEGOs, 3D printing) |
-| PLA | Biodegradable, recommended for FDM printing |
-| Mylar | Thin polyester film, used in fabrication |
+| **Acrylic** | Rigid, transparent sheets — common in laser cutting |
+| **Plexiglass** | Shatter-resistant alternative to glass |
+| **Nylon** | Flexible, strong, used in 3D printing |
+| **ABS** | Durable thermoplastic (LEGOs, 3D printing) |
+| **PLA** | Biodegradable, recommended for FDM printing |
+| **Mylar** | Thin polyester film, used in fabrication |
+
+![Plastic Types](images/plastictypes.png)
+
+### Acrylic
+A rigid, transparent thermoplastic often used as a lightweight alternative to glass.
+- **Rigid and transparent** — available in clear and colored sheets
+- **Common in laser cutting** — cuts and engraves cleanly
+- **Scratch resistant** — more durable than glass for many applications
+- Available in 1/16", 1/8", and 1/4" thicknesses
+- Can be solvent-welded, drilled, and heat-formed
+
+> 💡 *Found in: display cases, signage, laser-cut enclosures, windows, lighting*
+
+### Plexiglass
+A brand name for a type of acrylic (PMMA) known for its shatter resistance and optical clarity.
+- **Shatter-resistant** alternative to standard glass
+- **Lightweight** — half the weight of glass
+- **Weather and UV resistant** — does not yellow easily outdoors
+- Easier to cut and drill than glass
+- Often used interchangeably with acrylic
+
+> 💡 *Found in: aquariums, protective barriers, skylights, picture frames, safety shields*
+
+### Nylon
+A strong, flexible synthetic thermoplastic polymer used widely in engineering and 3D printing.
+- **Flexible and strong** — excellent impact and abrasion resistance
+- **Used in 3D printing** — requires higher print temperatures (~240°C)
+- **Wear resistant** — ideal for moving parts like gears and hinges
+- Absorbs moisture from the air (hygroscopic) — store filament sealed
+- Self-lubricating surface
+
+> 💡 *Found in: gears, hinges, cable ties, textiles, 3D printed mechanical parts*
+
+### ABS (Acrylonitrile Butadiene Styrene)
+A common durable thermoplastic known for its toughness and ease of machining.
+- **Durable thermoplastic** — strong and impact resistant
+- **Used in LEGOs and 3D printing** — one of the original FDM filaments
+- **Easy to sand, drill, and glue** — great for post-processing
+- Requires a heated bed when 3D printing (~100°C)
+- Emits fumes when printing — use in ventilated space
+
+> 💡 *Found in: LEGO bricks, automotive parts, electronic housings, pipes, 3D printed prototypes*
+
+### PLA (Polylactic Acid)
+A biodegradable thermoplastic made from renewable resources like corn starch or sugarcane.
+- **Biodegradable** — made from plant-based materials
+- **Recommended for FDM printing** — easiest filament to print with
+- **Easy to print** — does not require a heated bed; low warping
+- Prints at lower temperatures (~190–220°C)
+- More brittle than ABS — not ideal for high-stress mechanical parts
+
+> 💡 *Found in: 3D printed prototypes, packaging, disposable cutlery, medical implants*
+
+### Mylar
+A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thin, strong polyester film.
+- **Thin polyester film** — available in very thin, flexible sheets
+- **Used in fabrication** — stencils, templates, and wearable electronics
+- **Heat and tear resistant** — strong for its weight
+- **Reflective and electrically insulating**
+- Can be cut with a vinyl cutter or laser cutter
+
+> 💡 *Found in: stencils, space blankets, balloons, capacitors, wearable e-textiles, food packaging*
 
 ### Glue Types
 
-![Common Glue Types](images/glue-types.png)
+![Common Glue Types](images/glues.png)
 
 | Glue | Best For | Notes |
 |---|---|---|
@@ -85,7 +211,7 @@ Paper comes in different weights and thicknesses.
 
 ### Fastening Tools
 
-![Fastening Tools](images/fastening-tools.png)
+![Fastening Tools](images/fasteningtools.png)
 
 | Tool | Tip Type | Common Sizes | Best For |
 |---|---|---|---|
@@ -96,7 +222,7 @@ Paper comes in different weights and thicknesses.
 
 ### Pliers & Wire Tools
 
-![Common Hand Tools](images/hand-tools.png)
+![Common Hand Tools](images/wirecutters.png)
 
 | Tool | Description | Best For |
 |---|---|---|
@@ -108,7 +234,7 @@ Paper comes in different weights and thicknesses.
 
 #### Digital Caliper
 
-![Parts of a Digital Caliper](images/digital-caliper.png)
+![Parts of a Digital Caliper](images/digitalcalipers.png)
 
 | # | Part | Function |
 |---|---|---|
