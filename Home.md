@@ -1,6 +1,4 @@
-# Welcome to the Physical Computing & Wearables Wiki
-
-## Physical Computing
+# Physical Computing
 
 ### [Electronics & Programming](ElectronicsAndProgramming)
 - [What is Physical Computing?](ElectronicsAndProgramming#what-is-physical-computing) – Project types and inspiration
