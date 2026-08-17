@@ -1,6 +1,6 @@
 # Welcome to the Physical Computing & Wearables Wiki
 
-## 📚 Quick Navigation
+## Physical Computing
 
 ### [Electronics & Programming](ElectronicsAndProgramming)
 - [What is Physical Computing?](ElectronicsAndProgramming#what-is-physical-computing) – Project types and inspiration
@@ -16,8 +16,8 @@
 ### [Making & Fabrication](MakingAndFabrication)
 - [Making Materials](MakingAndFabrication#-making-materials) – Paper, wood, metal, and plastic material glossary
 - [Basic Tools & Materials](MakingAndFabrication#️-basic-tools--materials) – Hammers, pliers, glue, and measuring tools
-- [Digital Fabrication Tools](MakingAndFabrication#-digital-fabrication-tools) – Vinyl cutters, laser cutters, and CNC mills
-- [3D Printing](MakingAndFabrication#-3d-printing) – FDM/SLS/SLA overview and Bambu Lab X1 Carbon workflow
+- [Digital Fabrication Tools](MakingAndFabrication#️-digital-fabrication-tools) – Vinyl cutters, laser cutters, and CNC mills
+- [3D Printing](MakingAndFabrication#️-3d-printing) – FDM/SLS/SLA overview and Bambu Lab X1 Carbon workflow
 - [3D Design](MakingAndFabrication#-3d-design) – CAD resources and 3D model sites
 
 ---

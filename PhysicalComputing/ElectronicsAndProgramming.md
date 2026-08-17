@@ -4,7 +4,7 @@
 
 Physical Computing means building interactive physical systems by the use of software and hardware that can sense and respond to the analog world.
 
-![Interactive System](images/img-001.png)
+![Interactive System](../images/img-001.png)
 
 ## Project Types:
 
@@ -77,11 +77,11 @@ This section covers what a microcontroller is, the different development boards 
 - A small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals.
 - Used in automatically controlled products: automobile engine control systems, implantable medical devices, remote controls, appliances, power tools, and more.
 
-![Small microcontroller board example](images/img-002.png)
+![Small microcontroller board example](../images/img-002.png)
 
 ### Microcontroller vs Development Boards
 
-![Microcontroller vs Development Board](images/microcontrollervsdevboard.png)
+![Microcontroller vs Development Board](../images/microcontrollervsdevboard.png)
 
 #### Microcontroller
 
@@ -197,7 +197,7 @@ Microchip	PolarFire
 | **Programmed With** | MPLAB / C | Arduino IDE / C | C/C++ / Python | C / Rust | VHDL / Verilog |
 | **Best For** | Industrial, automotive | Hobby, 
 
-![Microcontroller Architecture](images/microarch.png)
+![Microcontroller Architecture](../images/microarch.png)
 
 ### Licensing
 
@@ -223,7 +223,7 @@ This section walks through flashing your Circuit Playground Express, installing 
   - `code.py` – the main program file the Express runs
   - `/lib` folder – add files and folders here to access sensors and peripherals
 
-![Circuit Playground Express drives](images/img-013.png)
+![Circuit Playground Express drives](../images/img-013.png)
 
 #### Resources
 - [Welcome to CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython)
@@ -243,7 +243,7 @@ This section walks through flashing your Circuit Playground Express, installing 
 ### Adding Libraries
 Current Adafruit libraries can be downloaded here: [https://circuitpython.org/libraries](https://circuitpython.org/libraries). Download the version that matches the version of CircuitPython you are running. Library files should be placed in the `lib` folder on your `CIRCUITPY` drive.
 
-![Adding a library to the lib folder](images/img-015.png)
+![Adding a library to the lib folder](../images/img-015.png)
 
 ---
 
@@ -253,8 +253,8 @@ Current Adafruit libraries can be downloaded here: [https://circuitpython.org/li
 
 This is the board used throughout this course.
 
-![Adafruit Circuit Playground Express](images/img-009.png)
-![Adafruit Circuit Playground Express pinout](images/img-010.png)
+![Adafruit Circuit Playground Express](../images/img-009.png)
+![Adafruit Circuit Playground Express pinout](../images/img-010.png)
 
 **ATSAMD21 ARM Cortex M0 Processor, running at 3.3V and 48MHz**
 
@@ -290,7 +290,7 @@ Your computer and the microcontroller have a symbiotic relationship. The compute
 
 > **Electricity will always follow the path of least resistance.**
 
-![Path of least resistance](images/img-018.gif)
+![Path of least resistance](../images/img-018.gif)
 
 **Watts = Volts × Amps**
 
@@ -305,8 +305,8 @@ Your computer and the microcontroller have a symbiotic relationship. The compute
 ### Switches
 Physical inputs that connect or disconnect metal plates to allow electric current to flow.
 
-![Switch types](images/img-020.png)
-![Switch types detail](images/img-021.png)
+![Switch types](../images/img-020.png)
+![Switch types detail](../images/img-021.png)
 
 [Types of Switches – Electronics Basics](https://www.thegeekpub.com/245859/types-of-switches-electronics-basics/)
 
@@ -314,7 +314,7 @@ Physical inputs that connect or disconnect metal plates to allow electric curren
 - Act to reduce current flow and lower voltage levels within circuits.
 - Measured in **Ohms**.
 
-![Resistor](images/img-022.jpg)
+![Resistor](../images/img-022.jpg)
 
 #### Resistor Types
 | Type | Description |
@@ -334,7 +334,7 @@ Physical inputs that connect or disconnect metal plates to allow electric curren
 - Long leg: Anode (Positive +)
 - Short leg: Cathode (Negative -)
 
-![LED polarity](images/img-037.jpg)
+![LED polarity](../images/img-037.jpg)
 
 ### Relay
 - Electrically operated switch using an electromagnet to mechanically operate a switch.
@@ -348,7 +348,7 @@ Physical inputs that connect or disconnect metal plates to allow electric curren
 ### Breadboard
 A breadboard lets you prototype circuits without soldering, by pushing component legs and jumper wires into a grid of spring-loaded connectors.
 
-![Breadboard basic setup](images/img-049.png)
+![Breadboard basic setup](../images/img-049.png)
 
 ---
 
@@ -375,8 +375,8 @@ CircuitPython is a programming language designed to simplify experimenting and l
 
 ### Anatomy of Code
 
-![Variables, Functions, Class, and Library](images/img-201.png)
-![Anatomy of a CircuitPython script](images/img-014.png)
+![Variables, Functions, Class, and Library](../images/img-201.png)
+![Anatomy of a CircuitPython script](../images/img-014.png)
 
 ### code.py
 Every CircuitPython board runs a file named `code.py` as its main program:
@@ -436,7 +436,7 @@ while True:
     led.value = True
 ```
 
-![Digital output wiring](images/img-050.png)
+![Digital output wiring](../images/img-050.png)
 
 ### Digital Input – Basic Button
 
@@ -464,7 +464,7 @@ while True:
     time.sleep(0.01)
 ```
 
-![Button wiring](images/img-051.png)
+![Button wiring](../images/img-051.png)
 
 ### Analog In
 
@@ -501,7 +501,7 @@ while True:
     time.sleep(0.1)
 ```
 
-![PWM duty cycle](images/img-055.png)
+![PWM duty cycle](../images/img-055.png)
 
 ### Advanced Sensors
 - [Circuit Playground Express Sensor Guide](https://learn.adafruit.com/adafruit-circuit-playground-express)
@@ -535,7 +535,7 @@ pixels = neopixel.NeoPixel(pin, amount, brightness=0.1, auto_write=False)
 | `brightness` | Range from 0 (off) to 1.0 (full brightness) |
 | `auto_write` | `True` = auto update (slow); `False` = update on `.show()` (faster) |
 
-![Neopixel wiring](images/img-016.png)
+![Neopixel wiring](../images/img-016.png)
 
 ### All Pixels On
 
@@ -609,7 +609,7 @@ Reference for the three motor types you'll encounter in physical computing proje
 
 ### DC Motor
 
-![DC motor](images/img-042.jpg)
+![DC motor](../images/img-042.jpg)
 
 The magnetic field in a brush DC motor is produced by current sent through a commutator and brush connected to the rotor. The commutator is an electrical switch that reverses the current direction to produce steady rotating torque.
 
@@ -617,7 +617,7 @@ The magnetic field in a brush DC motor is produced by current sent through a com
 
 ### Servo Motor
 
-![Servo motor](images/img-044.jpg)
+![Servo motor](../images/img-044.jpg)
 
 Consists of a DC motor, gear assembly, and feedback control circuitry. A **PWM signal** controls the servo motor's position via a comparator that generates an error signal from the control and potentiometer reference signals.
 
@@ -628,7 +628,7 @@ Consists of a DC motor, gear assembly, and feedback control circuitry. A **PWM s
 
 ### Stepper Motor
 
-![Stepper motor](images/img-046.png)
+![Stepper motor](../images/img-046.png)
 
 By energizing coils step by step in a particular order, the magnetic fields attract or repel the rotor to achieve continuous motion — and stop at any position.
 
@@ -648,7 +648,7 @@ Sending data one bit at a time.
 
 - [ASCII Table](https://www.asciitable.com/)
 
-![USB connector types](images/img-012.png)
+![USB connector types](../images/img-012.png)
 
 ### Serial Bus Types
 

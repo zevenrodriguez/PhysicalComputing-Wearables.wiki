@@ -22,7 +22,7 @@ Paper comes in different weights and thicknesses.
 | Tracing / Vellum | Translucent/transparent |
 | Chipboard | Sturdy, heavyweight, neutral-colored paperboard |
 
-![Paper types](images/paperweightguide.png)
+![Paper types](../images/paperweightguide.png)
 
 ### 🪵 Wood Types
 
@@ -34,7 +34,7 @@ Paper comes in different weights and thicknesses.
 | **Composites** | MDF (Medium Density Fibreboard), Hardboard |
 | **Veneer** | Thin sheet of wood |
 
-![Wood types](images/woodtypes.png)
+![Wood types](../images/woodtypes.png)
 
 ### Solid Wood
 Natural wood cut directly from a tree. Each species has unique grain patterns, color, and hardness.
@@ -68,7 +68,7 @@ An extremely thin slice of real wood (typically 0.6mm–6mm thick) applied over 
 | **Stainless Steel** | Corrosion resistant, hygienic, strong | Medical tools, kitchen equipment, fasteners |
 | **Copper** | Excellent conductor, antimicrobial, malleable | Wiring, electronics, plumbing, PCBs |
 
-![Wood types](images/metaltypes.png)
+![Wood types](../images/metaltypes.png)
 
 ### Aluminum
 A lightweight, silvery-white metal that is one of the most widely used metals in the world.
@@ -121,7 +121,7 @@ A reddish-brown metal known for being one of the best electrical and thermal con
 | **PLA** | Biodegradable, recommended for FDM printing |
 | **Mylar** | Thin polyester film, used in fabrication |
 
-![Plastic Types](images/plastictypes.png)
+![Plastic Types](../images/plastictypes.png)
 
 ### Acrylic
 A rigid, transparent thermoplastic often used as a lightweight alternative to glass.
@@ -185,7 +185,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 
 ### Glue Types
 
-![Common Glue Types](images/glues.png)
+![Common Glue Types](../images/glues.png)
 
 | Glue | Best For | Notes |
 |---|---|---|
@@ -202,7 +202,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 
 ### Hammers
 
-![Common Hammers](images/hammers.png)
+![Common Hammers](../images/hammers.png)
 
 | Hammer | Description | Best For |
 |---|---|---|
@@ -212,7 +212,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 
 ### Fastening Tools
 
-![Fastening Tools](images/fasteningtools.png)
+![Fastening Tools](../images/fasteningtools.png)
 
 | Tool | Tip Type | Common Sizes | Best For |
 |---|---|---|---|
@@ -223,7 +223,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 
 ### Pliers & Wire Tools
 
-![Common Hand Tools](images/wirecutters.png)
+![Common Hand Tools](../images/wirecutters.png)
 
 | Tool | Description | Best For |
 |---|---|---|
@@ -235,7 +235,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 
 #### Digital Caliper
 
-![Parts of a Digital Caliper](images/digitalcalipers.png)
+![Parts of a Digital Caliper](../images/digitalcalipers.png)
 
 | # | Part | Function |
 |---|---|---|
