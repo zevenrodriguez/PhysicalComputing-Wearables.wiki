@@ -194,6 +194,7 @@ A brand name for biaxially-oriented polyethylene terephthalate (BoPET) — a thi
 | **Epoxy** | Heavy-duty, multi-material bonding | Two-part (resin + hardener); waterproof; fills gaps |
 | **Elmer's Glue** | Paper, fabric, light crafts | Non-toxic, washable, flexible; not waterproof |
 | **Contact Cement** | Laminates, leather, rubber | Apply to both surfaces; instant bond; no repositioning |
+| **UV Glue** | Cures with ultraviolet light, crystal clear bond, bonds glass and clear plastics | Requires UV lamp to activate |
 
 ---
 
