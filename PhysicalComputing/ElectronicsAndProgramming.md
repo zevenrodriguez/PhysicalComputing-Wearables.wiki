@@ -4,7 +4,8 @@
 
 Physical Computing means building interactive physical systems by the use of software and hardware that can sense and respond to the analog world.
 
-![Interactive System](../images/img-001.png)
+![Interactive System](images/img-001.png)
+images\img-001.png
 
 ## Project Types:
 
