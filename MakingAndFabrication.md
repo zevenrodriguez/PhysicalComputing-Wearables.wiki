@@ -261,10 +261,22 @@ Digital manufacturing is an integrated approach to manufacturing centered around
 
 | Tool | Primary Use |
 |---|---|
-| Vinyl Cutter | Cuts flat materials (paper, cardstock, fabric, vinyl) |
-| Laser Cutter | Cuts and engraves using a laser beam |
-| CNC Machine | Mills materials using computer-controlled movements |
-| 3D Printer | Builds objects layer by layer from digital files |
+| [Vinyl Cutter](#vinyl-cutter-cricut) | Cuts flat materials (paper, cardstock, fabric, vinyl) |
+| [Laser Cutter](#laser-cutter-beambox) | Cuts and engraves using a laser beam |
+| [CNC Machine](#cnc-machine-nomad-883-pro) | Mills materials using computer-controlled movements |
+| [3D Printer](#️-3d-printing) | Builds objects layer by layer from digital files |
+
+## 🖨️ Digital Fabrication Machines
+
+| Machine | Type | Image |
+|---|---|---|
+| **Cricut Maker** | Vinyl Cutter | <img src="https://cricut.com/dw/image/v2/BHBM_PRD/on/demandware.static/-/Sites-cricut-master-catalog/default/dw8e9780f4/images//2/0/2003925-3_7.jpg?sw=449&q=65" alt="Cricut Maker" width="320"> |
+| **Cricut Maker 3** | Vinyl Cutter | <img src="https://cricut.com/dw/image/v2/BHBM_PRD/on/demandware.static/-/Sites-cricut-master-catalog/default/dw925ecada/PDPMVP/1_DTC_Hero_2008335.png?sw=661&q=65" alt="Cricut Maker 3" width="320"> |
+| **Beambox Pro** | Laser Cutter | <img src="https://cdn.shoplightspeed.com/shops/668924/files/64097390/original/beamboxpro-product.jpg" alt="Beambox Pro" width="320"> |
+| **Nomad 883 Pro** | CNC Mill | <img src="https://carbide3d.com/assets/images/land/nomad883.jpg" alt="Nomad 883 Pro" width="320"> |
+| **Bambu Lab X1 Carbon** | 3D Printer |  <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Joyymvz1IKvvPQN_ta5fyAHaHR%3Fr%3D0%26pid%3DApi&f=1&ipt=5f030595f6d8e619427afba617fe734bd461bc7e4768b5a50691592fe4fded81&ipo=images" alt="Bambu Lab X1 Carbon" width="320"> |
+| **Bambu Lab H2D** | 3D Printer |  <img src="https://img.matterhackers.com/g/Z3M6Ly9taC1wcm9kdWN0LWltYWdlcy9wcm9kL2U5ODNkMzRlLWNhZjgtNDIwOC04ZTRlLTJiZmY5ZmJhMTZjNQ=w900-h675-c-rw-e365" alt="Bambu Lab H2D" width="320"> |
+
 
 ### Vinyl Cutter (Cricut)
 
