@@ -283,6 +283,16 @@ Digital manufacturing is an integrated approach to manufacturing centered around
 - [Introduction: Design Space Tour](https://learn.cricut.com/)
 - [Cricut Site](https://home.cricut.com/cricut-maker)
 - [Cricut Design Software](https://design.cricut.com/)
+- [Design Space Screen Overview](https://help.cricut.com/hc/en-us/articles/26751604105879-Canvas-screen-Design-Space-Guide)
+
+#### Machine Layout
+<img alt="Machine Layout" src="images/cricutmachinelayout.png">
+
+#### Load Mat
+<img alt="Load Mat" src="images/loadingmachine.png">
+
+#### Tool Change
+<img alt="Load Mat" src="images/changetool.png">
 
 **Materials:** Paper, Cardstock, Chipboard, Felt, Cloth
 
