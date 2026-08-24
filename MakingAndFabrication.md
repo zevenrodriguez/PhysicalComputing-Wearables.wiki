@@ -285,6 +285,7 @@ Digital manufacturing is an integrated approach to manufacturing centered around
 - [Cricut Design Software](https://design.cricut.com/)
 - [Design Space Screen Overview](https://help.cricut.com/hc/en-us/articles/26751604105879-Canvas-screen-Design-Space-Guide)
 
+*From Cricut Manual*
 #### Machine Layout
 <img alt="Machine Layout" src="images/cricutmachinelayout.png">
 
