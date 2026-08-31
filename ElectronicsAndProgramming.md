@@ -221,8 +221,6 @@ This section walks through flashing your Circuit Playground Express, installing 
   - `code.py` – the main program file the Express runs
   - `/lib` folder – add files and folders here to access sensors and peripherals
 
-![Circuit Playground Express drives](images/img-013.png)
-
 #### Resources
 - [Welcome to CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython)
 - [https://circuitpython.org/](https://circuitpython.org/)
