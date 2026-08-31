@@ -765,8 +765,16 @@ while True:
         sparkle.animate()
 ```
 
-## Motors
-### DC Motor
+## Advanced Sensors
+
+- [Circuit Playground Express Sensor Guide](https://learn.adafruit.com/adafruit-circuit-playground-express)
+- [Circuit Python Libraries](https://circuitpython.org/libraries)
+- [Basic Component Overview Video](https://drive.google.com/file/d/1uuAidg_ZTXW-95NKnWk5GawGqTOcT-VX/view?usp=sharing)
+
+### Motors
+
+
+#### DC Motor
 
 ![DC motor](images/img-042.jpg)
 
@@ -776,7 +784,7 @@ The magnetic field in a brush DC motor is produced by current sent through a com
 
 [DC Motors - IQS Directory](https://www.iqsdirectory.com/articles/electric-motor/dc-motors.html)
 
-### Servo Motor
+#### Servo Motor
 
 - [Servo Example](https://drive.google.com/file/d/110CJgYk_xsDYr3auXFtPGWQpiCgg51rw/view?usp=sharing)
 - [Servo Video](https://drive.google.com/file/d/1usLQVNHOR3cU_vnkwznEu1pKssMBvfHc/view?usp=sharing)
@@ -797,13 +805,45 @@ The DC motor shaft is connected to the potentiometer shaft (knob) through the ge
 
 [Servo Motor - Electronic Wings](https://www.electronicwings.com/sensors-modules/servo-motor)
 
-### Stepper Motor
+#### Stepper Motor
 
 ![Stepper motor](images/img-046.png)
 
 When we energize or let current flow through the coils, particular magnetic fields are generated in the stator that either attract or repel the rotor. By activating the coils step by step, one after another in a particular order, we can achieve continuous motion of the rotor - and we can also make it stop at any position.
 
 [Stepper Motors and Arduino - How To Mechatronics](https://howtomechatronics.com/tutorials/arduino/stepper-motors-and-arduino-the-ultimate-guide/)
+
+
+### Sound
+
+- [Beeps and Boops](https://drive.google.com/file/d/10W9Tr1mUu7hwwg_kaA1Pyoe5LAtUudUi/view?usp=sharing)
+- [Beeps and Boops Through Built-In Speaker](https://drive.google.com/file/d/1onUv8Uq7ryfOcGj0xvy6LkWsjYj0kS_t/view?usp=sharing)
+- [Playing Audio](https://drive.google.com/file/d/1cvsMk6tsM6eG-zwe650Tx-CU8OUey3Xl/view?usp=drive_link)
+- [Sound and Time](https://drive.google.com/file/d/1pRFZ0ZsK1yCzZY6iMkbSM8oBsu33mR59/view?usp=sharing)
+- [Detecting Sound](https://drive.google.com/file/d/10slVphYlHZ2PvcRjyCHQG2yZtWwj0iOq/view?usp=sharing)
+  - [Sound Input Video](https://drive.google.com/file/d/1un9lY5mEz-ML8RlR7um9Ydf9CoZOj78V/view?usp=sharing)
+- [Sound files](https://drive.google.com/drive/folders/13BtoZeUtRYkjVpLDPFk248o-bqEEqRke?usp=sharing)
+- [Preparing sound files](https://learn.adafruit.com/microcontroller-compatible-audio-file-conversion)
+
+### Accelerometer
+
+[Adafruit LIS3DH Documentation](https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython)
+
+- [Video](https://drive.google.com/file/d/1ubHA9QLQYNfLO6Id7rcGrbymOy1dOWWy/view?usp=sharing)
+- Examples
+  - [Accelerometer Output](https://drive.google.com/file/d/10apYo8WkjVVps3-DMLtzoJ8zRXH05bf8/view?usp=sharing)
+  - [Shake & Tap](https://drive.google.com/file/d/10tDcaJeTlKPOl36x6nIs6z2Sw0ALfTyO/view?usp=sharing)
+- [Include LIS3DH Library](https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython)
+- [Include adafruit bus device](https://learn.adafruit.com/circuitpython-basics-i2c-and-spi/i2c-devices#i2cdevice-library-2837726)
+
+### Other Built-In Sensors
+
+- [CircuitPython Cap Touch](https://learn.adafruit.com/adafruit-circuit-playground-express/adafruit2-circuitpython-cap-touch)
+- [CircuitPython Storage](https://learn.adafruit.com/adafruit-circuit-playground-express/circuitpython-storage)
+- [Playground Light Sensor](https://learn.adafruit.com/adafruit-circuit-playground-express/playground-light-sensor)
+
+
+
 
 ## ⚡ Electronics Basics
 
