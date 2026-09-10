@@ -814,14 +814,19 @@ When we energize or let current flow through the coils, particular magnetic fiel
 
 ### Sound
 
-- [Beeps and Boops](https://drive.google.com/file/d/10W9Tr1mUu7hwwg_kaA1Pyoe5LAtUudUi/view?usp=sharing)
-- [Beeps and Boops Through Built-In Speaker](https://drive.google.com/file/d/1onUv8Uq7ryfOcGj0xvy6LkWsjYj0kS_t/view?usp=sharing)
-- [Playing Audio](https://drive.google.com/file/d/1cvsMk6tsM6eG-zwe650Tx-CU8OUey3Xl/view?usp=drive_link)
-- [Sound and Time](https://drive.google.com/file/d/1pRFZ0ZsK1yCzZY6iMkbSM8oBsu33mR59/view?usp=sharing)
-- [Detecting Sound](https://drive.google.com/file/d/10slVphYlHZ2PvcRjyCHQG2yZtWwj0iOq/view?usp=sharing)
-  - [Sound Input Video](https://drive.google.com/file/d/1un9lY5mEz-ML8RlR7um9Ydf9CoZOj78V/view?usp=sharing)
-- [Sound files](https://drive.google.com/drive/folders/13BtoZeUtRYkjVpLDPFk248o-bqEEqRke?usp=sharing)
+- [Beeps and Boops](https://github.com/zevenrodriguez/PhysicalComputing-Wearables/blob/main/GeneralExamples/sound/basictone.py)
+- [Beeps and Boops Through Built-In Speaker](https://github.com/zevenrodriguez/PhysicalComputing-Wearables/blob/main/GeneralExamples/sound/sinewave.py)
+
+#### Playing WAV Files
+- [Sound and Time](https://github.com/zevenrodriguez/PhysicalComputing-Wearables/blob/main/GeneralExamples/sound/soundandtiming.py)
+- [Sound files](https://github.com/zevenrodriguez/PhysicalComputing-Wearables/tree/main/GeneralExamples/sound/SoundFiles)
 - [Preparing sound files](https://learn.adafruit.com/microcontroller-compatible-audio-file-conversion)
+
+### Sound Input
+
+- [Sound Input Video](https://drive.google.com/file/d/1un9lY5mEz-ML8RlR7um9Ydf9CoZOj78V/view?usp=sharing)
+- [Detecting Sound](https://github.com/zevenrodriguez/PhysicalComputing-Wearables/blob/main/GeneralExamples/sound/soundinput.py)
+
 
 ### Accelerometer
 
