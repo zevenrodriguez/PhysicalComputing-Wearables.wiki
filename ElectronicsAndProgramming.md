@@ -922,9 +922,31 @@ A breadboard lets you prototype circuits without soldering, by pushing component
 ![Breadboard basic setup](images/img-049.png)
 
 ---
+This page covers the Circuit Playground Express's inputs and outputs: switches, buttons, digital and analog IO, PWM, and the built-in sensors.
 
+## Working with the Slide Switch
 
-### Digital Output – Blink with Delay
+```python
+import board
+import digitalio
+import time
+
+slide_switch = digitalio.DigitalInOut(board.SLIDE_SWITCH)
+slide_switch.direction = digitalio.Direction.INPUT
+slide_switch.pull = digitalio.Pull.UP
+
+while True:
+  #print(slide_switch.value)
+  if(slide_switch.value == True):
+          print("Slide True")
+  else:
+          print("Slide False")
+  time.sleep(0.01)
+```
+
+## Intro to Digital IO
+
+### Digital Output
 
 Recipe: LED, 220 ohm resistor, signal wire, ground.
 
@@ -937,12 +959,14 @@ led = digitalio.DigitalInOut(board.A0)
 led.direction = digitalio.Direction.OUTPUT
 
 while True:
-    led.value = True
+        led.value = True
 ```
 
 ![Digital output wiring](images/img-050.png)
 
-### Digital Input – Basic Button
+### Digital Input
+
+#### Basic Button
 
 Recipe: Momentary button, 10k resistor, power, ground, signal wire.
 
@@ -952,25 +976,90 @@ import board
 import digitalio
 import neopixel
 
+# BUTTON_A is an reference to the 2 buttons on the Circuit Python Express
 switch = digitalio.DigitalInOut(board.BUTTON_A)
 switch.direction = digitalio.Direction.INPUT
+
+# pull controls the electrical behavoir of the pin
+# The standard Pull.DOWN as electricity flows through the pin, switch.value = False(LOW), When the button is pressed, switch.value = True(HIGH)
 switch.pull = digitalio.Pull.DOWN
+# Pull.UP inverses the behavior and enables the built in resistor
 
 pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
 
 while True:
-    if switch.value == True:
-        pixels.fill((0,255,0))
-        pixels.show()
-    else:
-        pixels.fill((0,0,0))
-        pixels.show()
-    time.sleep(0.01)
+        # str() converts variable output into string
+        # When adding string + string you get a sentence
+        # string + number, string + bool, string + variable wont work
+        print("Current switch value: " + str(switch.value))
+        if switch.value == True:
+              pixels.fill((0,255,0))
+              pixels.show()
+        else:
+              pixels.fill((0,0,0))
+              pixels.show()
+
+        time.sleep(0.01)  # debounce delay
 ```
 
 ![Button wiring](images/img-051.png)
 
+### Modes - modes.py
+
+This example allows you to use the button to activate different states. As you click the button, we keep track of when the user presses and releases by using the `wasPressed` variable - set to `True` when pressed, and reset when released so we're ready for the next press. Every time we detect a click, we increment the `mode` variable by 1. We then use `if`/`elif`/`else` to decide what should happen for each mode.
+
+```python
+import time
+import board
+import digitalio
+
+# BUTTON_A is an reference to the 2 buttons on the Circuit Python Express
+switch = digitalio.DigitalInOut(board.BUTTON_A)
+switch.direction = digitalio.Direction.INPUT
+
+# pull controls the electrical behavoir of the pin
+# The standard Pull.DOWN as electricity flows through the pin, switch.value = False(LOW), When the button is pressed, switch.value = True(HIGH)
+switch.pull = digitalio.Pull.DOWN
+
+wasPressed = False # Keeps track of the last time button was pressed
+mode = 0
+
+while True:
+        print("Current Mode: " + str(mode))
+        # print("Current switch value: " + str(switch.value))
+        if switch.value == True:
+            wasPressed = True # Keeps track that the button is pressed
+        else:
+            # This is the state when the button is de-pressed
+            # Check if the button was pressed in the past
+            if wasPressed == True:
+                wasPressed = False # Resets the variable for next time the button is pressed
+                mode = mode + 1 # Change the mode
+
+        if mode == 0:
+              print("You are in mode 0")
+        elif mode == 1:
+              print("You are in mode 1")
+        elif mode == 2:
+              print("You are in mode 2")
+        else:
+              print("Back to mode 0")
+              mode = 0
+
+        time.sleep(0.01)  # debounce delay
+```
+
+
+## Intro to Analog In Out
+
+[Adafruit Digital In/Out documentation](https://learn.adafruit.com/adafruit-circuit-playground-express/circuitpython-digital-in-out)
+
 ### Analog In
+
+Recipes:
+
+- Potentiometer: potentiometer, power, ground, signal wire
+- 2-wire analog sensor (photocell, phototransistor, thermistor): sensor, power, ground, 10k resistor, signal wire
 
 ```python
 import time
@@ -980,165 +1069,108 @@ import analogio
 analogin = analogio.AnalogIn(board.A1)
 
 while True:
-    potVoltage = analogin.value
-    print("Analog Voltage:" + str(potVoltage))
-    time.sleep(0.1)
+        potVoltage = analogin.value
+        #potVoltage = (analogin.value * 3.3) /65536
+        print("Analog Voltage:" + str(potVoltage))
+        time.sleep(0.1)
 ```
 
-### PWM – Pulse Width Modulation
+##### Potentiometer
 
-A PWM signal is a digital square wave where the frequency is constant, but the duty cycle can be varied between 0 and 100%.
+![Potentiometer wiring](images/img-052.png)
+
+##### 2-Wire Analog Sensor
+
+![2-wire analog sensor wiring](images/img-053.png)
+
+### Analog Out
+
+Recipe: LED or piezo, 220 ohm resistor, signal wire, ground.
+
+On the M-series boards, pin A0 can generate a true analog signal.
 
 ```python
+import time
+import board
+import analogio
+
+analogin = analogio.AnalogIn(board.A1)
+analog_out = analogio.AnalogOut(board.A0)
+
+while True:
+        potVoltage = analogin.value
+        analog_out.value = potVoltage
+        #potVoltage = (analogin.value * 3.3) /65536
+        print("Analog Voltage:" + str(potVoltage))
+        time.sleep(0.1)
+```
+
+## Analog and PWM
+
+On the M-series boards, pin A0 can generate a true analog signal. On the other pins, you can output a digital signal that mimics an analog signal, called PWM, or Pulse Width Modulation.
+
+![Analog vs digital signal](images/img-054.png)
+
+### PWM - Pulse Width Modulation
+
+A PWM signal is a digital square wave where the frequency is constant, but the fraction of time the signal is on (the duty cycle) can be varied between 0 and 100%.
+
+```python
+pwm = pwmio.PWMOut(board.D13, duty_cycle=0, frequency=440, variable_frequency=True)
+```
+
+- `pin` (Pin) - The pin to output to
+- `duty_cycle` (int) - The fraction of each pulse which is high (16-bit)
+- `frequency` (int) - The target frequency in Hertz (32-bit)
+- `variable_frequency` (bool) - True if the frequency will change over time (used for tones)
+
+#### Code - PWM LED Fade Up
+
+```python
+"""CircuitPython Essentials: PWM with Fixed Frequency example."""
 import time
 import board
 import pwmio
 
+# LED setup for most CircuitPython boards:
 led = pwmio.PWMOut(board.D13, frequency=5000, duty_cycle=0)
+
 curValue = 0
 
 while True:
-    curValue = curValue + 64
-    if (curValue >= 65536):
-        curValue = 0
-    led.duty_cycle = curValue
-    time.sleep(0.1)
+        curValue = curValue + 64
+        if (curValue >=65536):
+              curValue = 0
+        led.duty_cycle = curValue
+        print("PWM Out:" + str(curValue))
+        time.sleep(0.1)
 ```
 
 ![PWM duty cycle](images/img-055.png)
 
-### Advanced Sensors
-- [Circuit Playground Express Sensor Guide](https://learn.adafruit.com/adafruit-circuit-playground-express)
-- [CircuitPython Libraries](https://circuitpython.org/libraries)
-
-#### Sound Resources
-- [Beeps and Boops](https://drive.google.com/file/d/10W9Tr1mUu7hwwg_kaA1Pyoe5LAtUudUi/view?usp=sharing)
-- [Playing Audio](https://drive.google.com/file/d/1cvsMk6tsM6eG-zwe650Tx-CU8OUey3Xl/view?usp=drive_link)
-- [Detecting Sound](https://drive.google.com/file/d/10slVphYlHZ2PvcRjyCHQG2yZtWwj0iOq/view?usp=sharing)
-
-#### Accelerometer Resources
-- [Adafruit LIS3DH Documentation](https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/python-circuitpython)
-- [Shake & Tap Example](https://drive.google.com/file/d/10tDcaJeTlKPOl36x6nIs6z2Sw0ALfTyO/view?usp=sharing)
-
----
-
-## 💡 NeoPixel Guides
-
-NeoPixel is Adafruit's brand for individually-addressable RGB color pixels and strips based on the WS2812, WS2811, and SK6812 LED drivers.
-
-### Setup
+#### Code - Basic PWM Tone
 
 ```python
-pixels = neopixel.NeoPixel(pin, amount, brightness=0.1, auto_write=False)
-```
-
-| Parameter | Description |
-|---|---|
-| `pin` | Pin NeoPixels are connected to |
-| `amount` | How many NeoPixels are connected |
-| `brightness` | Range from 0 (off) to 1.0 (full brightness) |
-| `auto_write` | `True` = auto update (slow); `False` = update on `.show()` (faster) |
-
-![Neopixel wiring](images/img-016.png)
-
-### All Pixels On
-
-```python
-import board
-import neopixel
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-WHITE = (255, 255, 255)
-OFF = (0, 0, 0)
-
-pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
-
-while True:
-    pixels.fill(GREEN)
-    pixels.show()
-```
-
-### Neopixel Blink (no delay)
-
-```python
-import board
+"""CircuitPython Essentials PWM with variable frequency piezo example"""
 import time
-import neopixel
-
-flipflop = False
-startTime = time.monotonic()
-interval = 1.0
-pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
-
-while True:
-    if time.monotonic() - startTime > interval:
-        startTime = time.monotonic()
-        if flipflop == False:
-            pixels.fill((0,255,0))
-            flipflop = True
-        else:
-            pixels.fill((255,200,0))
-            flipflop = False
-        pixels.show()
-    time.sleep(0.1)
-```
-
-### LED Animations Library
-
-Install the `adafruit_led_animation` folder into your `/lib` folder.
-
-[Documentation](https://learn.adafruit.com/circuitpython-led-animations/basic-animations)
-
-```python
 import board
-import neopixel
-from adafruit_led_animation.animation.rainbow import Rainbow
+import pwmio
 
-pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
-rainbow = Rainbow(pixels, speed=0.1, period=2)
+# For the M0 boards:
+piezo = pwmio.PWMOut(board.A2, duty_cycle=0, frequency=440, variable_frequency=True)
 
 while True:
-    rainbow.animate()
+        for f in (262, 294, 330, 349, 392, 440, 494, 523):
+              piezo.frequency = f
+              piezo.duty_cycle = 65535 // 2  # On 50%
+              # number // number integer division
+              time.sleep(0.25)  # On for 1/4 second
+              piezo.duty_cycle = 0  # Off
+              time.sleep(0.05)  # Pause between notes
+        time.sleep(0.5)
 ```
 
-Available animations: `Solid`, `Blink`, `ColorCycle`, `Chase`, `Comet`, `Pulse`, `Rainbow`, `RainbowChase`, `RainbowComet`, `RainbowSparkle`, `Sparkle`, `SparklePulse`
 
----
-
-## 🔧 Motors
-
-Reference for the three motor types you'll encounter in physical computing projects.
-
-### DC Motor
-
-![DC motor](images/img-042.jpg)
-
-The magnetic field in a brush DC motor is produced by current sent through a commutator and brush connected to the rotor. The commutator is an electrical switch that reverses the current direction to produce steady rotating torque.
-
-[DC Motors – IQS Directory](https://www.iqsdirectory.com/articles/electric-motor/dc-motors.html)
-
-### Servo Motor
-
-![Servo motor](images/img-044.jpg)
-
-Consists of a DC motor, gear assembly, and feedback control circuitry. A **PWM signal** controls the servo motor's position via a comparator that generates an error signal from the control and potentiometer reference signals.
-
-- [Servo Example Code](https://drive.google.com/file/d/110CJgYk_xsDYr3auXFtPGWQpiCgg51rw/view?usp=sharing)
-- [Servo Motors – Adafruit Documentation](https://learn.adafruit.com/adafruit-circuit-playground-express/circuitpython-servo)
-- [Standard Servo Code](https://learn.adafruit.com/using-servos-with-circuitpython/high-level-servo-control#standard-servo-3067160)
-- [Continuous Servo Code](https://learn.adafruit.com/using-servos-with-circuitpython/high-level-servo-control#continuous-servo-3028359)
-
-### Stepper Motor
-
-![Stepper motor](images/img-046.png)
-
-By energizing coils step by step in a particular order, the magnetic fields attract or repel the rotor to achieve continuous motion — and stop at any position.
-
-[Stepper Motors and Arduino – How To Mechatronics](https://howtomechatronics.com/tutorials/arduino/stepper-motors-and-arduino-the-ultimate-guide/)
-
----
 
 ## 📡 Signals & Protocols
 
